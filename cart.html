@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart | Aspire Confectionery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="brand">
+        <img src="assets/aspire-monogram.png" alt="Aspire logo" class="brand-logo">
+        <span class="brand-name">Aspire Confectionery</span>
+    </a>
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="shop.html">Shop</a>
+        <a href="misthan.html">Misthan</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="active">My Cart <span data-cart-count>0</span></a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero">
+        <p class="eyebrow">Your selected treats</p>
+        <h1>My Cart</h1>
+        <p>Review your selections before sending an enquiry to Aspire.</p>
+    </section>
+
+    <section class="cart-layout page-section">
+        <div class="cart-items-panel">
+            <div class="section-heading left-heading">
+                <p class="eyebrow">Your selection</p>
+                <h2>Items in your cart</h2>
+            </div>
+            <div id="cart-list" aria-live="polite">
+                <p class="empty-cart">Your cart is currently empty.</p>
+            </div>
+            <div class="cart-total">
+                <strong id="cart-subtotal">Known-price subtotal: ₹0</strong>
+                <p>Items with prices to be confirmed are not included in this subtotal.</p>
+            </div>
+            <a href="shop.html" class="button button-outline">Continue shopping</a>
+        </div>
+
+        <div class="order-details-panel">
+            <div class="section-heading left-heading">
+                <p class="eyebrow">Almost there</p>
+                <h2>Enquiry details</h2>
+            </div>
+
+            <form id="order-form">
+                <label>Your name
+                    <input type="text" name="customerName" required>
+                </label>
+                <label>Phone or WhatsApp number
+                    <input type="tel" name="customerPhone" required>
+                </label>
+                <label>Email address
+                    <input type="email" name="customerEmail">
+                </label>
+                <label>Delivery location
+                    <input type="text" name="deliveryLocation">
+                </label>
+                <label>Additional instructions
+                    <textarea name="instructions" rows="4"></textarea>
+                </label>
+                <button type="button" class="button button-gold" data-order="whatsapp">Send enquiry on WhatsApp</button>
+                <button type="button" class="button button-outline" data-order="email">Prepare email enquiry</button>
+            </form>
+
+            <p class="small-note">
+                No online payment is taken on this website. Aspire will confirm
+                availability, final pricing, delivery charges and payment arrangements.
+                Your WhatsApp or email app will open a draft for you to review and send.
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-brand">Aspire Confectionery</div>
+    <p>Chocolates, Mithai &amp; More — made with passion, shared with love.</p>
+    <p>Ghatkopar East, Mumbai · +91 70214 97779</p>
+    <p>aspireconfectionary16@gmail.com</p>
+    <small>© 2026 Aspire Confectionery. All rights reserved.</small>
+</footer>
+
+</body>
+</html>
